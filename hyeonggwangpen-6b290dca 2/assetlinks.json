@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hyeonggwangpen.app",
+      "sha256_cert_fingerprints": [
+        "FE:AB:1E:C8:D9:D6:6F:6A:15:B9:F5:32:D1:08:FA:D7:BB:5F:0D:E1:6A:72:BD:6D:60:63:56:29:F3:BA:77:EB"
+      ]
+    }
+  }
+]
