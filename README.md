@@ -21,3 +21,17 @@
 - Supabase로 회원 인증과 데이터 저장을 처리하고, Google OAuth로 구글 로그인을 연결했습니다.
 - Cloudflare Pages로 배포했습니다.
 - Play 스토어 출시를 위해 Android TWA용 Digital Asset Links 파일을 준비했습니다.
+
+## 파일 구성
+| 파일 | 내용 |
+|---|---|
+| index.html | 앱 본체 (화면, 스타일, 기능이 모두 들어 있는 단일 파일) |
+| manifest.webmanifest | PWA 설치 정보 (이름, 아이콘, 색) |
+| sw.js | 서비스 워커 (오프라인 캐시) |
+| privacy.html | 개인정보처리방침 |
+| account-deletion.html | 계정 삭제 안내 |
+| assetlinks.json, _redirects | Android 앱(TWA) 연결용 파일과 Cloudflare Pages 경로 설정 |
+| icons/ | 앱 아이콘 |
+
+## 참고
+- index.html 안의 Supabase 키는 브라우저에서 쓰도록 만들어진 공개용 키(publishable key)입니다. 데이터 접근은 Supabase의 로그인과 행 단위 보안 규칙으로 막습니다.
